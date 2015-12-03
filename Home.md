@@ -80,7 +80,7 @@ You can clone AstroJournal repository with the git command:
 
 ```
 #!bash
-git clone https://pdp10@bitbucket.org/pdp10/astrojournal.git
+git clone https://github.com/pdp10/AstroJournal.git
 ```
 
 To compile AstroJournal on GNU/Linux type:
