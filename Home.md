@@ -34,7 +34,7 @@ AstroJournal requirements are:
 For windows users who installed MikTeX, the LaTeX packages url and mptopdf must be installed using the 
 MikTeX Manager.
 
-You can download the latest version of this software application [here](https://bitbucket.org/pdp10/astrojournal/downloads). Of note, the program size is MUCH smaller than what is reported. That is the size of the repository, which includes all the version history. After downloading and uncompressing the file, you can run AstroJournal on GNU/Linux typing:
+You can download the latest version of this software application [here](https://github.com/pdp10/AstroJournal/archive/master.zip). After downloading, uncompressing, and compiling AstroJournal, you can run it typing:
 
 ```
 # Then, if you are using GNU/Linux or MAC OS X, you can run AstroJournal on GNU/Linux typing (or clicking the icon):
@@ -95,4 +95,3 @@ Then, you can run AstroJournal on GNU/Linux typing:
 ./create_journal.sh
 
 ```
-
