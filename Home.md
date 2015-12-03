@@ -46,7 +46,7 @@ or
 create_journal.bat
 ```
 
-You can generate your own observation journal using AstroJournal, but you need to format the your observations using my file structure. You can find samples of these files in the folder [raw_reports](https://bitbucket.org/pdp10/astrojournal/src/master/raw_reports/?at=master), which is AstroJournal input folder. Each field MUST be delimited by a TAB character. 
+You can generate your own observation journal using AstroJournal, but you need to format the your observations using my file structure. You can find samples of these files in the folder [raw_reports](https://github.com/pdp10/AstroJournal/tree/master/raw_reports/?at=master), which is AstroJournal input folder. Each field MUST be delimited by a TAB character. 
 
 Here are some guidelines for using AstroJournal:
 
