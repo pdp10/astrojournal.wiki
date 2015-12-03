@@ -34,7 +34,7 @@ AstroJournal requirements are:
 For windows users who installed MikTeX, the LaTeX packages url and mptopdf must be installed using the 
 MikTeX Manager.
 
-You can download the latest version of this software application [here](https://github.com/pdp10/AstroJournal/archive/master.zip). After downloading, uncompressing, and compiling AstroJournal, you can run it typing:
+You can download the latest version of this software application [here](https://github.com/pdp10/AstroJournal/archive/master.zip). After downloading and uncompressing the file, you can run AstroJournal by typing:
 
 ```
 # Then, if you are using GNU/Linux or MAC OS X, you can run AstroJournal on GNU/Linux typing (or clicking the icon):
